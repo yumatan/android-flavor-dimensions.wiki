@@ -2,10 +2,10 @@ Welcome to the android-flavor-dimensions wiki!
 
 # MEMO
 
-## Default
+## Default Settings
 | Build Variant  | Build Type | Product Flavor | Flavor Dimensions |
 | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| debug  | debug  | -  | -  |
+| release  | release  | -  | -  |
 
 ## Add Product Flavors
